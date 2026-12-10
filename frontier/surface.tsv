@@ -4,6 +4,6 @@ formal-papers	catalogue	Google DeepMind Formal Papers / PaperLib and period repo
 formal-conjectures	catalogue	google-deepmind/formal-conjectures	README and licence metadata at 52c5a9346a79ff937989201f15495ee675483acb	repository pin only; development records unknown	pinned-metadata	research/pin-formal-conjectures/investigation.md	pin-formal-conjectures
 cogentic	catalogue	Google DeepMind Cogentic Cohen–Lenstra preprints	unknown	unknown	unpinned	docs/REMIT.md	pin-cogentic
 superhuman	catalogue	google-deepmind/superhuman (Aletheia)	unknown	unknown	unpinned	docs/REMIT.md	pin-superhuman
-anthropic-fermat	catalogue	Anthropic Fermat release	unknown	unknown	unpinned	docs/REMIT.md	pin-anthropic-fermat
+anthropic-fermat	catalogue	Anthropic Fermat release	README and formalization.yaml at 6e837e75355538c7f80bab5b956861e86c4eacc2	repository pin only; formalisation claim source-stated	pinned-metadata	research/pin-anthropic-fermat/investigation.md	pin-anthropic-fermat
 anthropic-zeta	catalogue	Anthropic Riemann zeta release	unknown	unknown	unpinned	docs/REMIT.md	pin-anthropic-zeta
 erdos-ai-wiki	catalogue	Erdős Problems AI wiki	unknown	unknown	unpinned	docs/REMIT.md	pin-erdos-ai-wiki
