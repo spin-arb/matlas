@@ -1,8 +1,8 @@
 # The frontier's shared settings. Nothing here depends on GitHub Actions.
 
 # The issues the optional Action mirrors STATUS.md and the Needs Louis list to (views, not state).
-status_issue = 1
-needs_louis_issue = 2
+status_issue = 2
+needs_louis_issue = 3
 
 # Operational reservation ceiling lives in limits.toml. The zero here is the format's migration
 # interlock (frontier.py config()): it is not the ceiling and must stay 0.

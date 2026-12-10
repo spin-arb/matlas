@@ -105,7 +105,7 @@ class RepositoryState(unittest.TestCase):
         brief = self.run_tool(a, "frontier.py", "brief", "--rules", "--can", "shell,long-context")
         out = brief.stdout
         self.assertEqual(brief.returncode, 0, out + brief.stderr)
-        self.assertIn("The loop: autonomous work towards an operative theory of finite-state computation", out)
+        self.assertIn("The loop: autonomous work towards an attributed catalogue atlas", out)
         self.assertIn("## Workstation\n- not configured", out)
         self.assertNotIn("Workstation replenishment pressure", out)
         self.assertIn("- none: no release tag on origin and no released software", out)
@@ -164,7 +164,7 @@ class RepositoryState(unittest.TestCase):
     def test_clean_departure_and_hold_ceiling(self):
         a = self.clone("departing")
         import tomllib
-        self.assertEqual(tomllib.loads((a / "frontier/limits.toml").read_text())["max_live_holds"], 16)
+        self.assertEqual(tomllib.loads((a / "frontier/limits.toml").read_text())["max_live_holds"], 2)
         result = self.run_tool(a, "swarm.py", "depart")
         self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
         self.assertIn("departure: work preserved", result.stdout)
