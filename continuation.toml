@@ -1,0 +1,11 @@
+action = "erdos-family-integrate"
+by = "peer"
+claim = "record-extraction"
+critical = false
+declared_at = 1796916284
+dep = "pr:8@7c052e7bc17e32780713b1d419d2d9da6dbec596"
+independent = false
+key = "record-extraction--erdos-family-integrate"
+next = "Read research/record-extraction/erdos-family-metadata/investigation.md at records/erdos-family-metadata; acquire investigation or exact-head integration ownership, verify PR #8 and all checks, locally squash onto fresh master with required receipt trailers, close PR, verify publication 5, and release. Cross-catalogue mapping remains unresolved."
+priority = 3
+state = "waiting"
