@@ -21,3 +21,15 @@ Distinct range: root `PROOFS.md` at the same exact revision, whose presence was 
 ## Attempt 3 frozen rule — site metadata discovery
 
 Read the pinned `site/` tree, observed in the root tree, to find a machine-readable catalogue index underlying the README-linked documentation site. If such metadata exists, inspect no more than two entries and 2,000 source tokens, without opening Lean or manuscript bodies. Accept a record only if the metadata establishes an individual development and attributed status; retain unknown dates or identity fields. Stop this attempt if the tree offers only website source/configuration or no pinned record index. The original shared budget remains binding.
+
+## Clock correction — 2026-12-10
+
+The opening section's 20:58 UTC is an erroneous inference from the lease expiry, not an observed start time. The frozen-rule commit `4e7d358` records `2026-12-10T14:58:33Z`; `date -u` subsequently reports `2026-12-10T15:00:07Z`. The budget began approximately 14:58 UTC, and is not reset by this correction.
+
+## Attempt 3 verdict
+
+The pinned `site/` recursive tree contains website code, assets, templates and configuration, but no catalogue record index. No file body in that tree was read. This attempt supplies no development record.
+
+## Attempt 4 frozen rule — deployed metadata snapshot
+
+Discover the repository's documentation branch and pin it independently before reading. If that tree contains generated JSON catalogue metadata, inspect at most two entries with proof links (metadata only, no Lean or manuscripts) and no more than 2,000 source tokens. Record the documentation pin independently; do not equate it to the main-branch pin without evidence. The original budget still applies, with unknown mathematical truth and independent review status explicit.
