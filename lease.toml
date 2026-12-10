@@ -10,5 +10,5 @@ programmes = ["record-extraction", "cross-catalogue-identity"]
 question = "Can one pinned openai/math family yield an attributed development record with an explicit Erdos problem identifier and a verified cross-catalogue locator using metadata alone?"
 draws_on = ["sources/registry.tsv@e5bfc85a14d8661013458a7cc1856b4d772f192e", "research/pin-openai-math/investigation.md@e5bfc85a14d8661013458a7cc1856b4d772f192e", "research/pin-formal-conjectures/investigation.md@e5bfc85a14d8661013458a7cc1856b4d772f192e"]
 base = "e5bfc85a14d8661013458a7cc1856b4d772f192e"
-released = false
+released = true
 checkpoint = "records/erdos-family-metadata"
