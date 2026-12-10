@@ -1,0 +1,60 @@
+{
+  "id": "anthropic-fermat-lean4",
+  "kind": {
+    "value": "formalisation of an existing result",
+    "interpretation": "Primary metadata: https://github.com/anthropics/fermats-last-theorem/blob/6e837e75355538c7f80bab5b956861e86c4eacc2/formalization.yaml, observed 2026-12-10; source-stated, not independently checked."
+  },
+  "statement": {
+    "value": "The project reports a Lean 4 formalisation of Fermat's Last Theorem: for every natural exponent n at least 3, no positive natural numbers a, b and c satisfy a^n + b^n = c^n. It follows the Frey–Serre–Ribet–Wiles–Taylor–Wiles strategy, with intermediate results formalised in the strength needed for that argument.",
+    "interpretation": "Primary metadata: https://github.com/anthropics/fermats-last-theorem/blob/6e837e75355538c7f80bab5b956861e86c4eacc2/formalization.yaml, observed 2026-12-10; source-stated, not independently checked."
+  },
+  "field": {
+    "value": "number theory; MSC2020 11D41; arXiv math.NT",
+    "interpretation": "Primary metadata: https://github.com/anthropics/fermats-last-theorem/blob/6e837e75355538c7f80bab5b956861e86c4eacc2/formalization.yaml, observed 2026-12-10; source-stated, not independently checked."
+  },
+  "dates": {
+    "value": {
+      "development": "unknown",
+      "release": "unknown",
+      "snapshot_commit": "2026-09-24T14:06:36Z",
+      "observed": "2026-12-10"
+    },
+    "interpretation": "GitHub commits API at 6e837e75355538c7f80bab5b956861e86c4eacc2 supplies the snapshot committer date; read metadata does not establish development or release dates."
+  },
+  "locators": [
+    {
+      "catalogue": "anthropic-fermat",
+      "revision": "6e837e75355538c7f80bab5b956861e86c4eacc2",
+      "path": "formalization.yaml",
+      "url": "https://github.com/anthropics/fermats-last-theorem/blob/6e837e75355538c7f80bab5b956861e86c4eacc2/formalization.yaml",
+      "selector": "project; status.main_results; review",
+      "interpretation": "Primary metadata: https://github.com/anthropics/fermats-last-theorem/blob/6e837e75355538c7f80bab5b956861e86c4eacc2/formalization.yaml, observed 2026-12-10; source-stated, not independently checked."
+    },
+    {
+      "catalogue": "anthropic-fermat",
+      "revision": "6e837e75355538c7f80bab5b956861e86c4eacc2",
+      "path": "Theorems/Thm_fermat_last_theorem.lean",
+      "url": "https://github.com/anthropics/fermats-last-theorem/blob/6e837e75355538c7f80bab5b956861e86c4eacc2/Theorems/Thm_fermat_last_theorem.lean",
+      "selector": "fermat_last_theorem",
+      "interpretation": "Primary metadata: https://github.com/anthropics/fermats-last-theorem/blob/6e837e75355538c7f80bab5b956861e86c4eacc2/formalization.yaml, observed 2026-12-10; source-stated, not independently checked. Metadata-named target, not opened; no Lean source was read."
+    }
+  ],
+  "status_claims": [
+    {
+      "status": "Lean-formalised with link",
+      "attributed_to": "Anthropic Fermat release metadata",
+      "link": "https://github.com/anthropics/fermats-last-theorem/blob/6e837e75355538c7f80bab5b956861e86c4eacc2/Theorems/Thm_fermat_last_theorem.lean",
+      "caveats": "The metadata labels review self-assessed and lists no reviewers. README reports a Lean build, comparator replay and a patched nanoda check; none was rerun here. This record establishes neither independent refereeing nor independently checked mathematical correctness. Source metadata says the development adapts existing arguments and builds on Imperial College London FLT, flt-regular and Mathlib.",
+      "interpretation": "Primary metadata: https://github.com/anthropics/fermats-last-theorem/blob/6e837e75355538c7f80bab5b956861e86c4eacc2/formalization.yaml, observed 2026-12-10; source-stated, not independently checked. Verification details and upstream attribution are also source-stated in https://github.com/anthropics/fermats-last-theorem/blob/6e837e75355538c7f80bab5b956861e86c4eacc2/README.md."
+    }
+  ],
+  "identities": [
+    {
+      "scheme": "named theorem",
+      "value": "Fermat's Last Theorem",
+      "match_strength": "explicit source attribution; no cross-catalogue equivalence established",
+      "interpretation": "Primary metadata: https://github.com/anthropics/fermats-last-theorem/blob/6e837e75355538c7f80bab5b956861e86c4eacc2/formalization.yaml, observed 2026-12-10; source-stated, not independently checked."
+    }
+  ],
+  "interpretation": "Metadata-derived source-stated record, not a checked record. README, formalization.yaml, root tree and licence metadata only; no Lean source or manuscript bodies read. Existing mathematical result, with reported formalisation status kept separate from independent acceptance."
+}
