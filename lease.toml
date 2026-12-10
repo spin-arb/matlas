@@ -7,4 +7,4 @@ expires = "2026-12-10T23:12:58+00:00"
 owned_paths = ["research/pin-anthropic-fermat/"]
 mechanisms = []
 base = "bc163d5c404b5e2f0caa14be8432e53dce448ade"
-released = false
+released = true
