@@ -1,10 +1,10 @@
-id = "pin-anthropic-fermat"
+id = "pin-superhuman"
 holder = "peer"
-instance = "52e9aa29113cca89"
-session = "89a1a4d01bbf"
-claimed_at = "2026-12-10T15:12:58+00:00"
-expires = "2026-12-10T23:12:58+00:00"
-owned_paths = ["research/pin-anthropic-fermat/"]
+instance = "26387ce5f6985d2d"
+session = "b468313c0570"
+claimed_at = "2026-12-10T15:20:41+00:00"
+expires = "2026-12-10T23:20:41+00:00"
+owned_paths = ["research/pin-superhuman/"]
 mechanisms = []
-base = "bc163d5c404b5e2f0caa14be8432e53dce448ade"
+base = "e5bfc85a14d8661013458a7cc1856b4d772f192e"
 released = false
