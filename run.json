@@ -5,11 +5,11 @@
   "custodian": "e1c74a93103334f4",
   "custody_deadline": "2026-12-10T17:11:43Z",
   "mode": "swarm",
-  "reason": "One independent own-clone peer started with owner preference for seed catalogue pins and fast registry publication. Native archives=0; verified terminal retirements=0; outstanding custody=1. Observable completion and preserved-clone retirement; no refill.",
+  "reason": "Native archives=0; verified terminal retirements=1; outstanding custody=0. Native completed turn observed; no active peer processes observed; independent own-clone depart passed: work preserved. PR 6 integrated at 5390d175549c079af90279a3bf4ab1c6802da9f6; deployment 48578174599 succeeded; durable public-URL proxy limitation handoff at e5bfc85a14d8661013458a7cc1856b4d772f192e. Origin lease af6a424 confirms released=true. Clone retained; no refill.",
   "requested": 1,
   "started": 1,
   "started_at": "2026-12-10T15:11:43Z",
-  "state": "active",
+  "state": "stopped",
   "unarchived": 1,
-  "updated_at": "2026-12-10T15:11:57Z"
+  "updated_at": "2026-12-10T15:18:08Z"
 }
