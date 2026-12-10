@@ -33,3 +33,19 @@ The pinned `site/` recursive tree contains website code, assets, templates and c
 ## Attempt 4 frozen rule — deployed metadata snapshot
 
 Discover the repository's documentation branch and pin it independently before reading. If that tree contains generated JSON catalogue metadata, inspect at most two entries with proof links (metadata only, no Lean or manuscripts) and no more than 2,000 source tokens. Record the documentation pin independently; do not equate it to the main-branch pin without evidence. The original budget still applies, with unknown mathematical truth and independent review status explicit.
+
+## Attempt 4 verdict and metadata evidence
+
+The `gh-pages` branch lookup returned HTTP 404. Paginated branch metadata identified `website` and `script-for-website`, both at `b4f817cf9b64185edc775713d20573ab1f8dc43a`. Its `site/data/conjectures.json` is a small sample-like index: it has no proof links and includes placeholder-like identifiers (including `SomeResult.some_theorem`). The JSON was screened for eligible proof-linked entries; none exists. No development record is admitted from this evidence. This branch is not treated as the main snapshot or as a verified deployed catalogue.
+
+Registry evidence, all at main revision `52c5a9346a79ff937989201f15495ee675483acb`:
+
+- [README and licensing section](https://github.com/google-deepmind/formal-conjectures/blob/52c5a9346a79ff937989201f15495ee675483acb/README.md): title, catalogue purpose, accuracy caveat and differentiated licences, all source-stated.
+- [LICENSE](https://github.com/google-deepmind/formal-conjectures/blob/52c5a9346a79ff937989201f15495ee675483acb/LICENSE): Apache-2.0 text; blob `d645695673349e3947e8e5ae42332d0ac3164cd7`.
+- README blob: `29ba0c01538ecfbd8ef0f5383200f6230014073f`.
+- GitHub root-tree API establishes `FormalConjectures/`; commit API reports commit date `2026-12-10T05:10:55Z`. Availability is the observed public repository on 2026-12-10, not a future guarantee.
+- `CONTRIBUTING.md` supplies tag semantics only. `research solved` includes accepted informal solutions, while a formal-proof link is a separate attribute. Neither a blanket solved count nor mathematical checking is inferred.
+
+## Durable scope handoff
+
+Registry pin is ready for publication. First metadata-derived development records remain unfulfilled; this is not completion of the requested registry-plus-records demonstration. No Lean bodies or manuscripts were opened. No source bodies are stored or re-hosted. A distinct follow-up should pin the generated data served by the official documentation site (for example by SHA-256) and verify its provenance before selecting one attributed entry. Start with `curl --fail --location https://google-deepmind.github.io/formal-conjectures/` solely to discover its metadata asset URLs; freeze that range and a new finite budget before reading entries. Do not use the sample index as proof evidence. The already tracked Pages configuration dependency may independently prevent public URL verification.
