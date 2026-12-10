@@ -1,0 +1,10 @@
+id = "pin-superhuman"
+holder = "peer"
+instance = "26387ce5f6985d2d"
+session = "b468313c0570"
+claimed_at = "2026-12-10T15:20:41+00:00"
+expires = "2026-12-10T23:20:41+00:00"
+owned_paths = ["research/pin-superhuman/"]
+mechanisms = []
+base = "e5bfc85a14d8661013458a7cc1856b4d772f192e"
+released = false
