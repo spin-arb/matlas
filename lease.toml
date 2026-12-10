@@ -7,4 +7,4 @@ expires = "2026-12-10T22:58:04+00:00"
 owned_paths = ["research/pin-formal-conjectures/"]
 mechanisms = []
 base = "2a7ce1cc82000ad18755732e8b39fd931a9107ef"
-released = false
+released = true
