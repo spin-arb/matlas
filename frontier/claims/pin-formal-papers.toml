@@ -1,0 +1,17 @@
+id = "pin-formal-papers"
+title = "Pin Formal Papers"
+kind = "write"
+zone = "smooth"
+needs = ["shell"]
+priority = 1
+status = "open"
+programme = false
+owned_paths = ["research/pin-formal-papers/"]
+mechanisms = []
+needs_louis = ""
+question = "Pin and publish one seed catalogue with first metadata-derived records."
+why = "First publication of a finite attributed atlas."
+stop_test = "Budget: 12000 tokens and 25 minutes. Verify exact repository/path/head/licence using metadata first; publish a registry row and at most three own-word records. Stop on either budget or unavailable access; preserve exact evidence and next command. No Lean or full manuscript reading."
+done_when = "Exact-head green PR locally squashed into master, publish increment raised and site verified; otherwise precise durable handoff."
+premises = ["docs/REMIT.md", "library/README.md"]
+links = []
