@@ -1,5 +1,5 @@
 target	part	what	documented	verified	state	evidence	claims
-openai-math	catalogue	openai/math	unknown	unknown	unpinned	docs/REMIT.md	pin-openai-math
+openai-math	catalogue	openai/math	README and one family metadata row at 231fff3d84657fd4e36282e32c099d048bbe6b68	repository pin only; mathematical claim source-stated	pinned-metadata	research/pin-openai-math/investigation.md	pin-openai-math
 formal-papers	catalogue	Google DeepMind Formal Papers / PaperLib and period repositories	unknown	unknown	unpinned	docs/REMIT.md	pin-formal-papers
 formal-conjectures	catalogue	google-deepmind/formal-conjectures	README and licence metadata at 52c5a9346a79ff937989201f15495ee675483acb	repository pin only; development records unknown	pinned-metadata	research/pin-formal-conjectures/investigation.md	pin-formal-conjectures
 cogentic	catalogue	Google DeepMind Cogentic Cohen–Lenstra preprints	unknown	unknown	unpinned	docs/REMIT.md	pin-cogentic
