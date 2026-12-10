@@ -1,0 +1,10 @@
+id = "pin-anthropic-fermat"
+holder = "peer"
+instance = "52e9aa29113cca89"
+session = "89a1a4d01bbf"
+claimed_at = "2026-12-10T15:12:58+00:00"
+expires = "2026-12-10T23:12:58+00:00"
+owned_paths = ["research/pin-anthropic-fermat/"]
+mechanisms = []
+base = "bc163d5c404b5e2f0caa14be8432e53dce448ade"
+released = false
