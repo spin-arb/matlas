@@ -7,4 +7,4 @@ expires = "2026-12-10T23:04:06+00:00"
 owned_paths = ["research/pin-openai-math/"]
 mechanisms = []
 base = "ecc58bf7f735d06fee555ff026bca3d322620825"
-released = false
+released = true
