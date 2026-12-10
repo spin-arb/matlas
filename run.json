@@ -1,15 +1,15 @@
 {
-  "archived": null,
+  "archived": 0,
   "attempts": 0,
-  "blocked": null,
+  "blocked": 0,
   "custodian": "652a745809d320f6",
   "custody_deadline": "2026-12-10T17:20:08Z",
   "mode": "swarm",
-  "reason": "started",
+  "reason": "One independent own-clone peer started within configured target 1 and observed native headroom 6. Shared preference: five unheld seed pins, cheapest interpretation first, small fast landing, no CI waiting; three owner-excluded pins left alone. Finite bounded join; no refill. Native archives=0; verified terminal retirements=0; outstanding custody=1.",
   "requested": 1,
-  "started": null,
+  "started": 1,
   "started_at": "2026-12-10T15:20:08Z",
-  "state": "launching",
-  "unarchived": null,
-  "updated_at": "2026-12-10T15:20:08Z"
+  "state": "active",
+  "unarchived": 1,
+  "updated_at": "2026-12-10T15:20:21Z"
 }
