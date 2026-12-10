@@ -5,11 +5,11 @@
   "custodian": "170e5aca64fc8435",
   "custody_deadline": "2026-12-10T17:19:00Z",
   "mode": "swarm",
-  "reason": "One independent own-clone peer started, matching configured target 1; runtime headroom 6. Shared owner preference: metadata-first record extraction and cross-catalogue identity; small fast contributions; never wait on CI. Finite bounded join; no refill. Native archives=0; verified terminal retirements=0; outstanding custody=1.",
+  "reason": "Configured one-peer preference batch complete; no refill. Native archives=0; verified terminal retirements=1; outstanding custody=0. Observed completed terminal turn, no active work processes, independent depart exit 0 with work preserved and clean clone, released=true lease on origin. PR 8 merged at 6e397d29d402bfed142d37b3afd06696f83b55cc; publication receipt on master 0bcd6a3. Cross-catalogue identity remains explicitly unknown. No CI waiting.",
   "requested": 1,
   "started": 1,
   "started_at": "2026-12-10T15:19:00Z",
-  "state": "active",
+  "state": "stopped",
   "unarchived": 1,
-  "updated_at": "2026-12-10T15:19:28Z"
+  "updated_at": "2026-12-10T15:28:01Z"
 }
