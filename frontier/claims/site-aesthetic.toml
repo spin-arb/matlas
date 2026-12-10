@@ -1,0 +1,17 @@
+id = "site-aesthetic"
+title = "Give arb⠶mat a real look: dense, house-styled, catalogue-first"
+kind = "build"
+zone = "smooth"
+needs = ["shell"]
+priority = 1
+status = "open"
+programme = false
+owned_paths = ["website/"]
+mechanisms = []
+needs_louis = ""
+question = "Can the site stop looking like an unstyled documentation template (default theme bar, a near-empty home page that only links onwards, a 'Publication 3' line) and become a dense, house-styled atlas whose home page is the registry itself?"
+why = "Louis, 2026-12-10 15:22: the arb⠶mat site looks horrible; all the spin-arb sites need an aesthetic overhaul, starting with this one. House style to draw on: arb.spin.systems (sakura-earthly stylesheet, Instrument Serif headings with Inter Tight text, the parchment gradient, the animated ident) and spin.systems (glass marbles, braille-sigil separators such as ⠶ and ⇴). Density over whitespace: show the data, not links to it."
+stop_test = "Within one session: the home page shows the catalogue registry inline (one compact row per catalogue: name, pinned revision, counts, kind, record count) with the latest records beneath it; house typography and palette replace the default theme chrome; an ident for arb⠶mat. Before/after screenshots at 390 and 1440 px in the delta. No new gating tests; ship the slice, raise a publish increment."
+done_when = "Integrate at the exact PR head; leave a delta and depart."
+premises = ["website/"]
+links = ["frontier/claims/catalogue-registry.toml"]
