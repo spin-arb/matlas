@@ -1,7 +1,7 @@
 id	title	url	revision	path	licence	availability	count	dates	interpretation
 openai-math	openai/math	unknown	unknown	unknown	unknown	unverified	unknown	unknown	commissioning lead; not verified
 formal-papers	Google DeepMind Formal Papers / PaperLib and period repositories	unknown	unknown	unknown	unknown	unverified	unknown	unknown	commissioning lead; not verified
-formal-conjectures	google-deepmind/formal-conjectures	unknown	unknown	unknown	unknown	unverified	unknown	unknown	commissioning lead; not verified
+formal-conjectures	Formal Conjectures	https://github.com/google-deepmind/formal-conjectures	52c5a9346a79ff937989201f15495ee675483acb	README.md; LICENSE; FormalConjectures/	Apache-2.0 (software); CC-BY-4.0 (other materials); third-party exceptions	public GitHub repository; observed 2026-12-10	unknown	snapshot commit 2026-12-10; observed 2026-12-10	Source-stated: README.md at this revision identifies a Lean conjecture-statement collection, cautions about formalisation accuracy, and specifies software/material licences with third-party exceptions; LICENSE confirms Apache-2.0. Observed: GitHub API repository identity, main head, commit date and root paths on 2026-12-10. Count and individual development status unknown; no proof or independent review inferred. See research/pin-formal-conjectures/investigation.md.
 cogentic	Google DeepMind Cogentic Cohen–Lenstra preprints	unknown	unknown	unknown	unknown	unverified	unknown	unknown	commissioning lead; not verified
 superhuman	google-deepmind/superhuman (Aletheia)	unknown	unknown	unknown	unknown	unverified	unknown	unknown	commissioning lead; not verified
 anthropic-fermat	Anthropic Fermat release	unknown	unknown	unknown	unknown	unverified	unknown	unknown	commissioning lead; not verified
