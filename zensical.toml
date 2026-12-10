@@ -1,0 +1,30 @@
+[project]
+nav = [{"Home" = "index.md"}, {"Registry" = "registry.md"}, {"Records" = "records.md"}]
+site_name = "arb⠶mat"
+site_description = "An atlas of attributed mathematical developments."
+site_url = "https://spin-arb.github.io/matlas/"
+docs_dir = "docs"
+site_dir = "public"
+copyright = "arb⠶mat · Independent mathematical research"
+extra_css = ["assets/site.css"]
+
+
+[project.theme]
+variant = "classic"
+font = false
+favicon = "assets/mark.svg"
+logo = "assets/mark.svg"
+features = ["navigation.top", "toc.follow"]
+
+[project.theme.palette]
+scheme = "default"
+primary = "custom"
+accent = "custom"
+
+[project.markdown_extensions.toc]
+permalink = true
+[project.markdown_extensions.pymdownx.arithmatex]
+generic = true
+[project.markdown_extensions.md_in_html]
+[project.markdown_extensions.tables]
+[project.markdown_extensions.sane_lists]

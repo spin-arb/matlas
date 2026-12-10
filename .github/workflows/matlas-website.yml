@@ -1,0 +1,64 @@
+name: Matlas website
+on:
+  push:
+    branches: [master]
+    paths:
+      - 'website/**'
+      - 'zensical.toml'
+      - 'library/**'
+      - 'sources/registry.tsv'
+      - '.github/workflows/matlas-website.yml'
+  pull_request:
+    paths:
+      - 'website/**'
+      - 'zensical.toml'
+      - 'library/**'
+      - 'sources/registry.tsv'
+      - '.github/workflows/matlas-website.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: matlas-website-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          fetch-depth: 0
+      - uses: astral-sh/setup-uv@v8.1.0
+        with:
+          cache-dependency-glob: zensical.toml
+      - run: uv run --no-project -p 3.13 --with zensical==0.0.71 python website/build.py
+      - run: python3 website/tests/check_site.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: matlas-site
+          path: website/_build
+
+  deploy:
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/master'
+    needs: build
+    runs-on: ubuntu-24.04
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/download-artifact@v4
+        with:
+          name: matlas-site
+          path: public
+      - run: touch public/.nojekyll
+      - uses: JamesIves/github-pages-deploy-action@v4.7.4
+        with:
+          branch: gh-pages
+          folder: public
+          force: false
+          git-config-name: Louis Maddox
+          git-config-email: louismmx@gmail.com
+          commit-message: Deploy Matlas from ${{ github.sha }}

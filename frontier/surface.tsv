@@ -1,0 +1,9 @@
+target	part	what	documented	verified	state	evidence	claims
+openai-math	catalogue	openai/math	unknown	unknown	unpinned	docs/REMIT.md	pin-openai-math
+formal-papers	catalogue	Google DeepMind Formal Papers / PaperLib and period repositories	unknown	unknown	unpinned	docs/REMIT.md	pin-formal-papers
+formal-conjectures	catalogue	google-deepmind/formal-conjectures	unknown	unknown	unpinned	docs/REMIT.md	pin-formal-conjectures
+cogentic	catalogue	Google DeepMind Cogentic Cohen–Lenstra preprints	unknown	unknown	unpinned	docs/REMIT.md	pin-cogentic
+superhuman	catalogue	google-deepmind/superhuman (Aletheia)	unknown	unknown	unpinned	docs/REMIT.md	pin-superhuman
+anthropic-fermat	catalogue	Anthropic Fermat release	unknown	unknown	unpinned	docs/REMIT.md	pin-anthropic-fermat
+anthropic-zeta	catalogue	Anthropic Riemann zeta release	unknown	unknown	unpinned	docs/REMIT.md	pin-anthropic-zeta
+erdos-ai-wiki	catalogue	Erdős Problems AI wiki	unknown	unknown	unpinned	docs/REMIT.md	pin-erdos-ai-wiki

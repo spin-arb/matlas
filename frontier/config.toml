@@ -1,0 +1,34 @@
+# The frontier's shared settings. Nothing here depends on GitHub Actions.
+
+# The issues the optional Action mirrors STATUS.md and the Needs Louis list to (views, not state).
+status_issue = 1
+needs_louis_issue = 2
+
+# Operational reservation ceiling lives in limits.toml. The zero here is the format's migration
+# interlock (frontier.py config()): it is not the ceiling and must stay 0.
+limits_file = "limits.toml"
+max_live_holds = 0
+max_open_claims = 20
+
+# Conservation of authority: these paths flag changes needing an authority/risk check.
+# The path alone does not require a second agent; substantive gates and RULES D still apply.
+protected = [
+  ".github/",
+  "AGENTS.md",
+  "CLAUDE.md",
+  "GEMINI.md",
+  "CHATGPT.md",
+  "docs/team/RULES.md",
+  "frontier/README.md",
+  "frontier/config.toml",
+  "frontier/limits.toml",
+  "frontier/SWARM.md",
+  "frontier/swarm.toml",
+  "frontier/tools/",
+]
+
+# Bounded catalogue reading policy
+[research_policy]
+policy = "Fast to first publication beats completeness. Read catalogue README, index, manifest and metadata first, then official announcements, then named dated secondary interpretations citing a pinned snapshot. Do not read Lean source or full manuscripts unless a specific claim requires it within a stated token budget; record any exception. Every field records its interpretation (primary metadata, official statement, or named secondary interpretation and date). Breadth before depth: registry rows first, catalogue revision deltas second, metadata-derived records third. Deeper reading is a separately claimed slice. Each stop test states token and time budgets; stop when either is spent and preserve an exact handoff. Stream small claims; every merge changing the site raises a publish increment."
+default_token_budget = 12000
+default_minutes = 25
