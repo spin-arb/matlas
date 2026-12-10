@@ -991,7 +991,10 @@ def _repo_name():
 
 
 def _live_read_pr(n):
-    return _gh_json(f"repos/{_repo_name()}/pulls/{n}")
+    try:
+        return _frontier().read_pr(n)
+    except SystemExit as exc:
+        raise ContinuationError(str(exc)) from exc
 
 
 def summarise_checks(runs, status, head=None):

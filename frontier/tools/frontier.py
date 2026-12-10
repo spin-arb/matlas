@@ -1601,6 +1601,66 @@ def read_open_prs():
     return None, "GitHub open-PR query failed or was incomplete"
 
 
+def normalise_local_squash(pr):
+    """Recognise a closed PR only from an immutable, tree-verified squash receipt.
+
+    API state is retained in api_merged. No API-only inference, comment, working-tree
+    receipt or claim status can turn a closure into integration evidence.
+    """
+    if pr.get("state") != "closed" or pr.get("merged") is not False:
+        return pr
+    number = pr.get("number")
+    head = (pr.get("head") or {}).get("sha")
+    if type(number) is not int or number < 1 or not re.fullmatch(r"[0-9a-f]{40}", head or ""):
+        sys.exit("invalid closed PR identity; refusing terminal transition")
+    _fetch_master(strict=True)
+    rc, candidates = git("log", "--first-parent", "--format=%H", "--fixed-strings",
+                         f"--grep=Matlas-PR: {number}", "origin/master")
+    if rc:
+        sys.exit("cannot inspect local-squash receipts")
+    matches = []
+    for commit in candidates.splitlines():
+        rc, body = git("show", "-s", "--format=%B", commit)
+        if rc:
+            sys.exit("cannot read local-squash receipt")
+        rows = re.findall(r"^Matlas-([A-Za-z]+): (.*)$", body, re.M)
+        if ("PR", str(number)) not in rows:
+            continue
+        fields = dict(rows)
+        if len(rows) != len(fields) or set(fields) != {"PR", "Head", "Base", "Claim", "Tree"}:
+            sys.exit("malformed or duplicate local-squash receipt")
+        matches.append((commit, fields))
+    if not matches:
+        return pr  # ordinary closed-unmerged cancellation
+    if len(matches) != 1:
+        sys.exit("ambiguous local-squash receipts; refusing terminal transition")
+    commit, fields = matches[0]
+    claim = claim_header(pr.get("body") or "")
+    base_repo = (pr.get("base", {}).get("repo") or {}).get("full_name")
+    if (not claim or not base_repo or base_repo != github_repository()
+            or pr.get("base", {}).get("ref") != "master" or fields["Head"] != head
+            or fields["Claim"] != claim
+            or any(not re.fullmatch(r"[0-9a-f]{40}", fields[k]) for k in ("Head", "Base", "Tree"))):
+        sys.exit("local-squash receipt disagrees with exact PR head, claim or base")
+    rc, parents = git("show", "-s", "--format=%P", commit)
+    if rc or parents != fields["Base"]:
+        sys.exit("local-squash receipt must name the squash's sole parent")
+    rc, tree = git("rev-parse", f"{commit}^{{tree}}")
+    if rc or tree != fields["Tree"]:
+        sys.exit("local-squash receipt tree does not match the committed tree")
+    if git("merge-base", "--is-ancestor", commit, "origin/master")[0]:
+        sys.exit("local squash is not on origin/master")
+    if git("cat-file", "-e", f"{head}^{{commit}}")[0]:
+        rc, _ = git("fetch", "-q", "--no-tags", "origin", f"refs/pull/{number}/head")
+        if rc or git("rev-parse", "FETCH_HEAD") != (0, head):
+            sys.exit("cannot fetch the local squash's exact PR head")
+    rc, merged_tree = git("merge-tree", "--write-tree", fields["Base"], head)
+    if rc or merged_tree != tree:
+        sys.exit("local-squash tree differs from the conflict-free exact-head merge")
+    return {**pr, "api_merged": False, "merged": True, "merge_commit_sha": commit,
+            "merged_at": None, "local_squash": True}
+
+
 def read_pr(number):
     """Read a single PR, including merge state; never trust stale local review metadata."""
     repo = github_repository()
@@ -1616,7 +1676,7 @@ def read_pr(number):
             if proc.returncode == 0:
                 pr = json.loads(proc.stdout)
                 if isinstance(pr, dict):
-                    return pr
+                    return normalise_local_squash(pr)
         except (OSError, subprocess.TimeoutExpired, ValueError):
             pass
     headers = {"Accept": "application/vnd.github+json", "User-Agent": "frontier-review"}
@@ -1628,7 +1688,7 @@ def read_pr(number):
         with urllib.request.urlopen(req, timeout=8) as response:
             pr = json.load(response)
         if isinstance(pr, dict):
-            return pr
+            return normalise_local_squash(pr)
     except (OSError, ValueError):
         pass
     sys.exit(f"cannot read current PR #{number}; refusing integration transition")
