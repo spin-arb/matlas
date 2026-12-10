@@ -1,0 +1,15 @@
+id = "pages-configuration"
+title = "Enable GitHub Pages from gh-pages root"
+kind = "ops"
+zone = "smooth"
+needs = ["github-pages-admin"]
+priority = 1
+status = "blocked"
+owned_paths = []
+needs_louis = "The available GitHub integration returns HTTP 403 Resource not accessible by integration for Pages configuration. Set Settings → Pages → Deploy from a branch → gh-pages / root after deployment creates that branch. Browser control is unavailable. Then Claude can add arb.spin.systems/mat redirect and listing; no GitLab changes."
+question = "Enable the commissioned public site without changing its URL."
+why = "First publication requires Pages configuration outside the available credential permissions."
+stop_test = "Budget: 1000 tokens, 3 minutes. Verify the setting and public URL after access is supplied; no credential expansion or alternate hosting."
+done_when = "Pages serves https://spin-arb.github.io/matlas/ from gh-pages root."
+premises = ["docs/REMIT.md"]
+links = ["https://github.com/spin-arb/matlas/settings/pages"]

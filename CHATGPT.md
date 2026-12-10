@@ -5,7 +5,7 @@ There is no coordinator. The repository's files under
 channel or message board.
 
 **Start here:**
-1. With a shell, run `python3 frontier/tools/frontier.py brief --rules --can <abilities>` from current origin/master. Without a shell, read only the marked brief loop in frontier/README.md and compact issue #1; load procedures when applicable.
+1. With a shell, run `python3 frontier/tools/frontier.py brief --rules --can <abilities>` from current origin/master. Without a shell, read only the marked brief loop in frontier/README.md and compact issue #2; load procedures when applicable.
 2. Consult [the mathematical remit](docs/REMIT.md), relevant programme, source pins and local record dependencies as needed. Issue #2 mirrors owner-only decisions.
 3. For read-only work (review, exploration, mathematical audit, synthesis), read the primary files,
    commits and evidence bundles directly — never rely on prose summaries.

@@ -60,7 +60,7 @@ decision to a verbatim entry in [`docs/journal/decisions.md`](../journal/decisio
 ## D. What needs Louis
 
 Each counts only when Louis says so in an owner session (recorded verbatim, A4). Pending items go
-on the relevant claim's `needs_louis`, in plain words with a recommendation (issue #2):
+on the relevant claim's `needs_louis`, in plain words with a recommendation (issue #3):
 
 1. approving or amending these rules or any standing governance rule;
 2. widening the mandate or any agent's authority (A1);

@@ -1,6 +1,6 @@
 # automata-theory
 
-**From current `origin/master`, start with `python3 frontier/tools/frontier.py brief --rules --can <your execution abilities>`.** It prints the mandatory compact loop and live state; do not first read the full frontier README. Later checkpoints use `brief` without `--rules`. Without a shell, read only the marked loop in [frontier/README.md](frontier/README.md) and compact issue #1. There is no coordinator. Read applicable runbook sections at point of use; use `frontier.py evidence TERM` to search prior records.
+**From current `origin/master`, start with `python3 frontier/tools/frontier.py brief --rules --can <your execution abilities>`.** It prints the mandatory compact loop and live state; do not first read the full frontier README. Later checkpoints use `brief` without `--rules`. Without a shell, read only the marked loop in [frontier/README.md](frontier/README.md) and compact issue #2. There is no coordinator. Read applicable runbook sections at point of use; use `frontier.py evidence TERM` to search prior records.
 
 **Research destination: an atlas of attributed mathematical developments.** Read docs/REMIT.md and library/README.md. For `take one`, use .agents/skills/take-one/SKILL.md; choose independently, acquire atomically, complete one bounded contribution through exact-head local squash and publication. No source transcription or re-hosting.
 

@@ -47,6 +47,7 @@ jobs:
     runs-on: ubuntu-24.04
     permissions:
       contents: write
+      pages: write
     steps:
       - uses: actions/checkout@v5
       - uses: actions/download-artifact@v4
@@ -62,3 +63,9 @@ jobs:
           git-config-name: Louis Maddox
           git-config-email: louismmx@gmail.com
           commit-message: Deploy Matlas from ${{ github.sha }}
+      - name: Configure commissioned Pages source
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api repos/${{ github.repository }}/pages --jq '.source' || gh api repos/${{ github.repository }}/pages -X POST -f 'source[branch]=gh-pages' -f 'source[path]=/'
