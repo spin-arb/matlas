@@ -1,0 +1,9 @@
+# Erdős family metadata and identity
+
+## Frozen rule — 2026-12-10
+
+Investigation: `record-extraction--erdos-family-metadata`; session `37567cdb6a5d`. Budget starts at acquisition approximately 15:21 UTC: 25 minutes and 12,000 research tokens, with at most 3,000 source-text tokens. Read metadata only: pinned openai/math README/index, first at most three index lines explicitly naming an Erdős number, then at most one selected family metadata document. For cross-catalogue identity, inspect the pinned formal-conjectures tree for that same number and official generated metadata only if discoverable without Lean or manuscript reading. No source bodies stored in this repository.
+
+Completeness is one development, not the family population or every manuscript. Accuracy requires an own-word source-stated claim and direct pinned locators for every identifier. An equal explicit Erdős problem number supports problem-level identity only, never proof equivalence. Do not infer formalisation, independent checking, novelty or truth from a filename, a solved tag or proof link. Unknown fields stay explicit. If no second metadata entry exists within budget, retain the single-source record and document the identity obstruction. Existing registry rows already pin these sources; no registry re-admission is necessary. No Lean or full manuscripts may be read.
+
+Prior evidence: pin-openai-math supplies exact index and README pins; pin-formal-conjectures establishes a valid catalogue pin and warns that the website-branch JSON has placeholder entries and no proof links. That failed branch is not retried. Incident `frontier/incidents/2026-12-10-terminal-delta-append.md` was read: new terminal evidence will use a new delta file, and check failures will stop publication. Its malformed legacy incident filename/front matter are outside this record scope; no incident registry repair is attempted.
