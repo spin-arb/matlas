@@ -1,15 +1,15 @@
 {
-  "archived": null,
+  "archived": 0,
   "attempts": 0,
-  "blocked": null,
+  "blocked": 0,
   "custodian": "170e5aca64fc8435",
   "custody_deadline": "2026-12-10T17:19:00Z",
   "mode": "swarm",
-  "reason": "started",
+  "reason": "One independent own-clone peer started, matching configured target 1; runtime headroom 6. Shared owner preference: metadata-first record extraction and cross-catalogue identity; small fast contributions; never wait on CI. Finite bounded join; no refill. Native archives=0; verified terminal retirements=0; outstanding custody=1.",
   "requested": 1,
-  "started": null,
+  "started": 1,
   "started_at": "2026-12-10T15:19:00Z",
-  "state": "launching",
-  "unarchived": null,
-  "updated_at": "2026-12-10T15:19:00Z"
+  "state": "active",
+  "unarchived": 1,
+  "updated_at": "2026-12-10T15:19:28Z"
 }
