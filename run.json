@@ -1,15 +1,15 @@
 {
-  "archived": null,
+  "archived": 0,
   "attempts": 0,
-  "blocked": null,
+  "blocked": 0,
   "custodian": "e1c74a93103334f4",
   "custody_deadline": "2026-12-10T17:11:43Z",
   "mode": "swarm",
-  "reason": "started",
+  "reason": "One independent own-clone peer started with owner preference for seed catalogue pins and fast registry publication. Native archives=0; verified terminal retirements=0; outstanding custody=1. Observable completion and preserved-clone retirement; no refill.",
   "requested": 1,
-  "started": null,
+  "started": 1,
   "started_at": "2026-12-10T15:11:43Z",
-  "state": "launching",
-  "unarchived": null,
-  "updated_at": "2026-12-10T15:11:43Z"
+  "state": "active",
+  "unarchived": 1,
+  "updated_at": "2026-12-10T15:11:57Z"
 }
