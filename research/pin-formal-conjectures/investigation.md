@@ -13,3 +13,11 @@ The pinned README establishes a conjecture-statement catalogue, not blanket proo
 ## Attempt 2 frozen rule — proof index metadata
 
 Distinct range: root `PROOFS.md` at the same exact revision, whose presence was observed in the root tree. This is an index-metadata attempt under the original claim's metadata-first stop test; Attempt 1's narrower result remains frozen. Use at most one named proof entry and its explicitly linked metadata, without opening Lean source or manuscripts. Record only what the index attributes: the development identity, proof/formalisation classification, attributed proof link, and caveats. Do not infer AI authorship, theorem truth, original statement, proof date or independent refereeing. A named classical problem can be summarised only to the precision supplied by metadata. Publish zero records if that is insufficient and preserve the obstruction. Both attempts share the original 12,000-token/25-minute budget.
+
+## Attempt 2 verdict
+
+`PROOFS.md` is contribution guidance, not a proof index, and supplies no individual development to record. The README-linked `CONTRIBUTING.md` distinguishes solved categories from formal-proof links, but its examples are instructions rather than catalogue entries. No record is inferred from them.
+
+## Attempt 3 frozen rule — site metadata discovery
+
+Read the pinned `site/` tree, observed in the root tree, to find a machine-readable catalogue index underlying the README-linked documentation site. If such metadata exists, inspect no more than two entries and 2,000 source tokens, without opening Lean or manuscript bodies. Accept a record only if the metadata establishes an individual development and attributed status; retain unknown dates or identity fields. Stop this attempt if the tree offers only website source/configuration or no pinned record index. The original shared budget remains binding.
